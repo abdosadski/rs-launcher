@@ -1,0 +1,75 @@
+{
+ "version": 1797016215718,
+ "files": [
+  {
+   "path": "xash3d.exe",
+   "size": 690688,
+   "sha256": "4639d5874fca2be9d392a94649936558c573f7ee0f1479bfcedeec4aa1de2064"
+  },
+  {
+   "path": "rs_csedition.dll",
+   "size": 3952128,
+   "sha256": "8e9449a93ceaa4106ca8a67aa752e32966ae06b540be771bc8793298ca68e90f"
+  },
+  {
+   "path": "filesystem_stdio.dll",
+   "size": 797696,
+   "sha256": "bebe4c3d116c887f9837a6330f264c30bd3d21689df48ab3aa902299ee2e022d"
+  },
+  {
+   "path": "menu.dll",
+   "size": 442880,
+   "sha256": "5d1f44efc741afa997321e3d8ee49c644d67725c53a7bbd09c5580a01ab6b25b"
+  },
+  {
+   "path": "ref_gl.dll",
+   "size": 1056768,
+   "sha256": "8981fae9a9f8c266443154b7c4111a757b70d15f1fd56ab71d1bd680169bdb9a"
+  },
+  {
+   "path": "SDL2.dll",
+   "size": 2330624,
+   "sha256": "3078a42c9b672a970a30a9bf070617a2dd676a94798ec6d5bd221caadc28a397"
+  },
+  {
+   "path": "avcodec-63.dll",
+   "size": 5021710,
+   "sha256": "1f6decebd7ba2c818f720abe232d33acd60a40abc4f52d7e30d5d83d9895de8f"
+  },
+  {
+   "path": "avformat-63.dll",
+   "size": 865806,
+   "sha256": "0014a4dedc6b03bdf257147235a5c1c1a643845bfa5bf11747888d2ae8a74cb1"
+  },
+  {
+   "path": "avutil-61.dll",
+   "size": 1012750,
+   "sha256": "27a258d100d0a035fa569e2c676fb47cf6785ae9c14985ec230b973df458ec88"
+  },
+  {
+   "path": "swresample-7.dll",
+   "size": 130062,
+   "sha256": "e13a599bebd8761e51f7b9186148a985192b0c5863c97109947e1a17cf342317"
+  },
+  {
+   "path": "swscale-10.dll",
+   "size": 1015310,
+   "sha256": "634dfa3f2b33f447488d05a7bde9418fecad504409b2c3e11865dac6dab30a27"
+  },
+  {
+   "path": "cstrike/cl_dlls/client.dll",
+   "size": 599552,
+   "sha256": "b4237a3f2403f231608c301ae2c4aa014afa038f517333e5a5971419eac14877"
+  },
+  {
+   "path": "cstrike/cl_dlls/menu.dll",
+   "size": 442880,
+   "sha256": "5d1f44efc741afa997321e3d8ee49c644d67725c53a7bbd09c5580a01ab6b25b"
+  },
+  {
+   "path": "cstrike/dlls/mp.dll",
+   "size": 1516032,
+   "sha256": "3514c738fc97258f3f5dd4dccbe694afaa43f2bfcf26da830d4b136780b34e10"
+  }
+ ]
+}
